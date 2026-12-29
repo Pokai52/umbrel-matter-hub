@@ -1,5 +1,5 @@
 manifestVersion: 1
-id: ha-matter-hub
+id: custom-matter-hub-app
 name: HA Matter Hub
 category: Smart Home
 version: "2.2.0"
