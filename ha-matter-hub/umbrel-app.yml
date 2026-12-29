@@ -1,0 +1,22 @@
+manifestVersion: 1
+id: ha-matter-hub
+name: HA Matter Hub
+category: Smart Home
+version: "2.0"
+tagline: Expose Home Assistant entities as Matter bridges
+description: >-
+  Bridges Home Assistant entities to Matter controllers (Apple Home, Google Home,
+  Alexa, SmartThings) using the RiDDiX/home-assistant-matter-hub fork.
+developer: RiDDiX (community fork)
+website: https://github.com/RiDDiX/home-assistant-matter-hub
+dependencies: []
+repo: https://github.com/RiDDiX/home-assistant-matter-hub
+support: https://github.com/RiDDiX/home-assistant-matter-hub/issues
+port: 8482
+path: ""
+defaultUsername: ""
+defaultPassword: ""
+releaseNotes: >-
+  Local umbrelOS tile wrapper for Home Assistant Matter Hub.
+submitter: local
+submission: https://github.com/getumbrel/umbrel-apps/pulls
